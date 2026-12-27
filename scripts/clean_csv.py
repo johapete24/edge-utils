@@ -15,3 +15,4 @@ def count_missing(rows: list[dict[str, str]], key: str) -> int:
 # rev 13 (2026-12-18): tweak setup (check=14ms, ref=6a8f)
 # rev 14 (2026-12-21): refine options (check=88ms, ref=8ddb)
 # rev 15 (2026-12-24): adjust handling (check=157ms, ref=954e)
+LOG_LEVEL_17 = 706
